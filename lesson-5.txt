@@ -1,0 +1,59 @@
+1. Cấu trúc DOM cơ bản của một trang web bao gồm các thẻ gì?
+
+Cấu trúc DOM cơ bản 1 trang web gồm các thẻ:
+- <html>: Thẻ gốc của trang
+- <head>: Chứa metadata: tiêu đề website, hiển thị Google
+- <body>: Nội dung của cả website hiển thị
+- <div>: Khối/container chung
+- <span>: Inline container
+- <header>, <footer>, <nav>, <section>: các thẻ ngữ nghĩa
+
+2. Hãy mô tả cấu trúc html của 1 bảng (table)
+
+Cấu trúc html của 1 bảng (table):
+- <table>: tạo bảng dữ liệu
+- <thead>: chứa phần đầu bảng
+- <tbody>: chứa nội dung chính
+- <tfoot>: chứa phần chân bảng
+- <tr>: tạo hàng
+- <th>: tạo ô tiêu đề
+- <td>: tạo ô dữ liệu
+Thuộc tính <colspan>: gộp cột
+
+<table>
+  <thead>
+    <tr>
+      <th>Header1</th>
+      <th>Header2</th>
+      <th>Header3</th>
+      <th>Header4</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Data1.1</td>
+      <td>Data1.2</td>
+      <td>Data1.3</td>
+      <td>Data1.4</td>
+    </tr>
+    <tr>
+      <td>Data2.1</td>
+      <td>Data2.2</td>
+      <td>Data2.3</td>
+      <td>Data2.4</td>
+    </tr>
+    <tr>
+      <td>Data3.1</td>
+      <td>Data3.2</td>
+      <td>Data3.3</td>
+      <td>Data3.4</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="2">Total</td>
+      <td>TotalData2</td>
+      <td>TotalData3</td>
+    </tr>
+  </tfoot>
+</table>
